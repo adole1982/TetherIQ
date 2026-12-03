@@ -3,9 +3,9 @@ import { ArrowRight, CheckCircle2, Clock3 } from 'lucide-react';
 
 interface ChangelogPageProps { navigate: (route: string) => void; onOpenDownload: () => void; }
 const entries = [
-  { label: 'Current preview', title: 'A catalogue that connects your projects', text: 'Build reusable technology and tool records in My Stack, map how projects fit together, import technologies from a manifest, and export project-scoped Markdown briefs and Mermaid diagrams. Explore six curated, guided pathways for planning AI projects, from Document RAG and agentic analytics to event-driven workflows.' },
-  { label: 'Available integrations', title: 'Bring project knowledge into your coding workflow', text: 'Use read-only MCP integrations for Cursor and Google Antigravity to bring selected knowledge from your technology stack and projects into new coding work.' },
-  { label: 'Future possibilities', title: 'More ways to work with assistants and teams', text: 'Potential additions include native setup for Codex and Claude Code, more assistant connectors, reusable architecture blueprints, cloud sync and team collaboration.' },
+  { label: 'Current preview', title: 'A catalogue that connects your projects', text: 'Browse 140+ researched tools in Explore, maintain reusable setups and resources in My Stack, and map how your projects fit together. Import technologies from a local manifest, export project-scoped Markdown briefs and Mermaid diagrams, and follow six guided pathways or worked-example learning guides.' },
+  { label: 'Available integrations', title: 'Bring project knowledge into your coding workflow', text: 'Use built-in, read-only MCP setup for Grok Build (formerly Cursor), Google Antigravity, and OpenAI Codex to bring selected stack and project context into your coding workflow. You can also set up other compatible local assistants, like Claude Code, manually.' },
+  { label: 'Future possibilities', title: 'More ways to work with assistants and teams', text: 'Potential additions include native setup for Claude Code, more assistant connectors, reusable architecture blueprints, cloud sync, and team collaboration.' },
 ];
 
 export const ChangelogPage: React.FC<ChangelogPageProps> = ({ onOpenDownload }) => <div className="min-h-screen">
