@@ -2,6 +2,7 @@ import React from 'react';
 import {
   ArrowRight,
   Check,
+  Compass,
   Database,
   FileCode2,
   LockKeyhole,
@@ -37,19 +38,24 @@ const steps = [
 
 const workspaceAreas = [
   {
+    icon: Compass,
+    title: 'Explore',
+    text: 'Browse 140+ AI and data tools to compare trade-offs, cost notes, and references—and record the ones you use in your stack.',
+  },
+  {
     icon: Database,
     title: 'My Stack',
-    text: 'Keep an inventory of technology setups, useful metadata and project memberships.',
+    text: 'Keep a reusable inventory of the tools, technologies, setups, and environments you use across your projects.',
   },
   {
     icon: Network,
     title: 'Projects',
-    text: 'See the architecture of a named effort, with app, agent and setup relationships.',
+    text: 'Map out each project\'s architecture, save the tools and technologies it uses and how they work together, and revisit or edit it as things evolve.',
   },
   {
     icon: Waypoints,
     title: 'Pathways',
-    text: 'Work through six approachable architecture patterns and production considerations.',
+    text: 'Walk through six guided AI and data architecture patterns—from prototype choices to production considerations.',
   },
 ];
 
@@ -112,7 +118,7 @@ export const HomePage: React.FC<HomePageProps> = ({ navigate, onOpenDownload }) 
     <section className="section">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl"><p className="eyebrow text-blue-700">A workspace for the decisions around your code</p><h2 className="section-title">Keep the architecture legible as the project changes.</h2><p className="section-copy">A catalogue is useful when it helps you decide. Tethermesh connects technology information to the setups and projects where those choices matter.</p></div>
-        <div className="mt-10 grid gap-5 md:grid-cols-3">
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {workspaceAreas.map(({ icon: Icon, title, text }) => <div key={title} className="feature-card"><Icon className="h-6 w-6 text-blue-600" /><h3 className="mt-5 text-lg font-bold text-slate-900">{title}</h3><p className="mt-2 text-sm leading-6 text-slate-600">{text}</p></div>)}
         </div>
       </div>
