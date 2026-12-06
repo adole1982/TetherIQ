@@ -23,6 +23,68 @@
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
 
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Tethermesh",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows",
+        "url": "https://www.tethermesh.dev/",
+        "image": "https://www.tethermesh.dev/brand/generated/tethermesh-og-preview.png",
+        "description": "A local-first Windows desktop workspace for cataloguing your AI and data stack, mapping project architecture, and sharing reviewed, read-only project context with coding assistants."
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Where are project records stored?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Project records are stored locally in the Windows desktop application. Backups and downloaded briefs can contain project metadata and should be handled appropriately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are credentials included in architecture briefs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Credentials are managed separately from project records and are not intended to be included in standard project briefs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is shared context read-only?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Supported MCP connections can read only the projects and information you select."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does a coding assistant handle shared context?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check your coding assistant's privacy policy and settings to understand how it handles shared context."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can shared project details contain sensitive information?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Project names and relationship labels may contain sensitive details. Check the context you selected before sharing."
+            }
+          }
+        ]
+      }
+    </script>
+
     <!-- Typography (Inter & JetBrains Mono) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

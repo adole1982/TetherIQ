@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "dev:web": "vite --config website/vite.config.ts",
-    "build:web": "vite build --config website/vite.config.ts",
+    "build:web": "vite build --config website/vite.config.ts && node website/prerender.mjs",
     "sidecar:build": "powershell -File sidecar/build.ps1",
     "test:adapters": "tsx test/adapters.test.ts",
     "test:proxy": "cross-env NODE_ENV=test tsx test/proxy.test.ts"

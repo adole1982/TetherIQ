@@ -1,0 +1,20 @@
+# Tethermesh
+
+> Tethermesh is a local-first Windows desktop workspace for cataloguing your AI and data stack, mapping project architecture, and sharing reviewed, read-only project context with coding assistants.
+
+Tethermesh sits alongside your code editor or AI coding assistant rather than replacing it. Project records are stored locally on Windows, and service credentials are managed separately from project briefs.
+
+## Core capabilities
+- **Explore:** Browse 140+ AI and data tools to compare trade-offs, cost notes, and official references, and record the ones you use in your stack.
+- **My Stack:** Maintain a reusable inventory of the tools, technologies, setups, and environments you use across projects.
+- **Projects & Maps:** Map out each project's architecture, save the tools and technologies it uses and how they work together, and revisit or edit it as things evolve.
+- **Pathways:** Walk through six guided AI and data architecture patterns (Document RAG, agentic analytics, tool-using agents, data ingestion, enterprise knowledge search, and event-driven AI workflows).
+- **Manifest Import:** Review technologies detected from local `package.json`, `requirements.txt`, or `pyproject.toml` files before saving them to your catalogue.
+- **AI Access & Briefs:** Share selected, read-only project context via built-in MCP setup for Grok Build (formerly Cursor), Google Antigravity, and OpenAI Codex, set up other compatible local assistants manually, or export project-scoped Markdown briefs and Mermaid diagrams.
+
+## Public pages
+- [Overview](https://www.tethermesh.dev/): Product overview and 3-step workflow.
+- [AI access](https://www.tethermesh.dev/mcp): Read-only MCP connections and portable architecture briefs.
+- [Security](https://www.tethermesh.dev/security): Local Windows storage, separate credentials, and privacy FAQs.
+- [Docs](https://www.tethermesh.dev/docs): Workspace orientation covering Explore, My Stack, Projects, Pathways, Manifest import, Exports, and Workspaces & backups.
+- [Changelog](https://www.tethermesh.dev/changelog): Current preview capabilities, available integrations, and future possibilities.
