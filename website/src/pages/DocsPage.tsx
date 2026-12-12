@@ -31,7 +31,7 @@ const sections = [
   {
     icon: ArrowRight,
     title: 'Exports and AI access',
-    text: 'Download a reviewed Markdown brief and Mermaid diagram, or share selected read-only context with Grok Build (formerly Cursor), Google Antigravity, OpenAI Codex, or another compatible local assistant.',
+    text: 'Download a reviewed Markdown brief and Mermaid diagram, or share selected read-only context with Grok Build (formerly Cursor), OpenAI Codex, or another compatible local assistant.',
   },
   {
     icon: HardDrive,

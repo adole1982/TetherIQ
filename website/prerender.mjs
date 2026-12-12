@@ -21,7 +21,7 @@ const ROUTES = [
     outFile: path.join(distDir, 'mcp', 'index.html'),
     title: 'AI access — Tethermesh',
     description:
-      'Share selected, read-only project context with Grok Build (formerly Cursor), Google Antigravity, OpenAI Codex, or other compatible local assistants.',
+      'Share selected, read-only project context with Grok Build (formerly Cursor), OpenAI Codex, or other compatible local assistants.',
     canonical: 'https://www.tethermesh.dev/mcp',
   },
   {

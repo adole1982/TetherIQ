@@ -10,7 +10,7 @@ Tethermesh sits alongside your code editor or AI coding assistant rather than re
 - **Projects & Maps:** Map out each project's architecture, save the tools and technologies it uses and how they work together, and revisit or edit it as things evolve.
 - **Pathways:** Walk through six guided AI and data architecture patterns (Document RAG, agentic analytics, tool-using agents, data ingestion, enterprise knowledge search, and event-driven AI workflows).
 - **Manifest Import:** Review technologies detected from local `package.json`, `requirements.txt`, or `pyproject.toml` files before saving them to your catalogue.
-- **AI Access & Briefs:** Share selected, read-only project context via built-in MCP setup for Grok Build (formerly Cursor), Google Antigravity, and OpenAI Codex, set up other compatible local assistants manually, or export project-scoped Markdown briefs and Mermaid diagrams.
+- **AI Access & Briefs:** Share selected, read-only project context via built-in MCP setup for Grok Build (formerly Cursor) and OpenAI Codex, set up other compatible local assistants manually, or export project-scoped Markdown briefs and Mermaid diagrams.
 
 ## Public pages
 - [Overview](https://www.tethermesh.dev/): Product overview and 3-step workflow.

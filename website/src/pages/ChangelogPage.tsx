@@ -4,7 +4,7 @@ import { ArrowRight, CheckCircle2, Clock3 } from 'lucide-react';
 interface ChangelogPageProps { navigate: (route: string) => void; onOpenDownload: () => void; }
 const entries = [
   { label: 'Current preview', title: 'A catalogue that connects your projects', text: 'Browse 140+ researched tools in Explore, maintain reusable setups and resources in My Stack, and map how your projects fit together. Import technologies from a local manifest, export project-scoped Markdown briefs and Mermaid diagrams, and follow six guided pathways or worked-example learning guides.' },
-  { label: 'Available integrations', title: 'Bring project knowledge into your coding workflow', text: 'Use built-in, read-only MCP setup for Grok Build (formerly Cursor), Google Antigravity, and OpenAI Codex to bring selected stack and project context into your coding workflow. You can also set up other compatible local assistants, like Claude Code, manually.' },
+  { label: 'Available integrations', title: 'Bring project knowledge into your coding workflow', text: 'Use built-in, read-only MCP setup for Grok Build (formerly Cursor) and OpenAI Codex to bring selected stack and project context into your coding workflow. You can also set up other compatible local assistants, like Claude Code, manually.' },
   { label: 'Future possibilities', title: 'More ways to work with assistants and teams', text: 'Potential additions include native setup for Claude Code, more assistant connectors, reusable architecture blueprints, cloud sync, and team collaboration.' },
 ];
 
